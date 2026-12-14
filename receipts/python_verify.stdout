@@ -1,0 +1,14 @@
+1. 6+6 Hamiltonian 5-cycle partition verified.
+   Even: [(0, 1, 2, 3, 4), (0, 1, 3, 4, 2), (0, 1, 4, 2, 3), (0, 2, 1, 4, 3), (0, 2, 3, 1, 4), (0, 3, 1, 2, 4)]
+   Odd : [(0, 1, 2, 4, 3), (0, 1, 3, 2, 4), (0, 1, 4, 3, 2), (0, 2, 1, 3, 4), (0, 2, 4, 1, 3), (0, 3, 2, 1, 4)]
+2. All 10 two-party mergers have identical projected edge multisets.
+3. Both line maxima equal 2a + 4b + 4c + 2d for nonnegative gaps.
+4. Regular pentagon ratio (2 + 3*phi)/(5*phi) = (2 + sqrt(5))/5.
+5a. All six even cycles match the cyclic edge indexing.
+5b. Regular kernel verified. All nine leading minors after deleting u0 are positive.
+120 permutations, 12 cycles, 51 non-discrete partitions (50 with 2 to 4 blocks, plus one with 1 block). Discrete and switched-flag controls passed.
+All 12 exact (integer, sqrt(160)) offsets reproduced in source order. Both leading terms are unique.
+The three-block projection has multiplicities 3 + 3 at (pair cut, singleton cut) = (2,2),(4,2).
+255 degree/partition checks through degree 4. 729 coefficient arrays through degree 2 gave 729 distinct graph sums and exactly 105 projected graph sums.
+Integer interior-anchor example, ten distinct square-free parts: [(290, 1), (370, 1), (41, 1), (29, 2), (130, 2), (185, 1), (58, 1), (197, 1), (274, 1), (37, 1)]
+Boundary-anchor negative control: the three perimeter slopes sum to zero.
