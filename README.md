@@ -35,3 +35,7 @@ SAVE_AXIOM_LOG="$log" bash scripts/verify_all.sh --plane &&
 ```
 
 The 19 core modules emit 83 selected `#print axioms` receipts. `--plane` adds `lean/UnconditionalClose.lean`, which checks the imported plane theorem and three local closure theorems for **87 receipts in all**. Without `--plane`, compare with `receipts/lean_83_build.stdout`. `receipts/python_verify.stdout` records the two optimized Python runs. `receipts/leanchecker.stdout` lists all 48 module replays followed by six rechecks after comment corrections. The manifest covers every release file except itself.
+
+## AI-Assisted Research & Verification Disclosure
+
+This work was conducted by **Anders Houlberg** (Research Lead, Ainders Math Lab, Copenhagen, Denmark) using Ainders Math Lab's AI-assisted mathematical research and formal-verification workflow, covering literature analysis, search-heuristic engineering, formalization, code synthesis, and independent multi-model adversarial review. Every mathematical claim and certificate in this repository is independently machine-checked by formal proof kernels and/or deterministic external verifiers, and the human author takes full responsibility for the release.
